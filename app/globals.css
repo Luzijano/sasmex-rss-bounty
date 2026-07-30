@@ -1,0 +1,358 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f7f4;
+  --foreground: #101312;
+  --muted: #53605c;
+  --line: #d8ded8;
+  --accent: #00785f;
+  --accent-dark: #004f43;
+  --signal: #d9342b;
+  --gold: #d8a028;
+  --panel: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+main {
+  overflow: hidden;
+}
+
+a {
+  color: inherit;
+}
+
+.hero {
+  min-height: 86vh;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(115deg, rgba(0, 120, 95, 0.12), transparent 46%),
+    linear-gradient(0deg, rgba(216, 160, 40, 0.16), transparent 55%),
+    var(--background);
+  border-bottom: 1px solid var(--line);
+  padding: 56px 22px;
+}
+
+.hero-grid,
+.content-band,
+.rules-grid,
+.community-section,
+.share-panel {
+  width: min(1120px, calc(100% - 44px));
+  margin: 0 auto;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+  gap: 42px;
+  align-items: center;
+}
+
+.eyebrow {
+  color: var(--accent-dark);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  margin: 0 0 14px;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(3.2rem, 8vw, 6.8rem);
+  line-height: 0.92;
+  letter-spacing: 0;
+  margin-bottom: 24px;
+  max-width: 840px;
+}
+
+h2 {
+  font-size: clamp(1.85rem, 4vw, 3.4rem);
+  line-height: 1;
+  letter-spacing: 0;
+  margin-bottom: 18px;
+}
+
+.lead {
+  color: var(--muted);
+  font-size: clamp(1.1rem, 2vw, 1.38rem);
+  line-height: 1.5;
+  max-width: 640px;
+}
+
+.hero-actions,
+.share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.button {
+  align-items: center;
+  border: 1px solid var(--foreground);
+  border-radius: 8px;
+  display: inline-flex;
+  font-weight: 800;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 18px;
+  text-decoration: none;
+}
+
+.button.primary {
+  background: var(--foreground);
+  color: white;
+}
+
+.signal-visual {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 28px 80px rgba(16, 19, 18, 0.12);
+  min-height: 430px;
+  overflow: hidden;
+  padding: 22px;
+  position: relative;
+}
+
+.pulse-header {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.pulse-header span {
+  background: #f1f3ef;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--accent-dark);
+  font-size: 0.8rem;
+  font-weight: 900;
+  padding: 8px 12px;
+}
+
+.wave {
+  background:
+    linear-gradient(90deg, transparent 0 5%, var(--signal) 5% 6%, transparent 6% 15%, var(--signal) 15% 16%, transparent 16% 27%, var(--signal) 27% 28%, transparent 28% 39%, var(--signal) 39% 40%, transparent 40% 100%),
+    repeating-linear-gradient(0deg, transparent 0 37px, rgba(0, 120, 95, 0.13) 37px 38px),
+    repeating-linear-gradient(90deg, transparent 0 37px, rgba(0, 120, 95, 0.13) 37px 38px);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  height: 210px;
+  margin: 24px 0;
+}
+
+.feed-card {
+  align-items: flex-start;
+  background: #f7faf5;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 16px;
+}
+
+.feed-card p {
+  color: var(--muted);
+  margin: 4px 0 0;
+}
+
+.feed-card.alt {
+  background: #fff8e8;
+}
+
+.feed-dot {
+  background: var(--accent);
+  border-radius: 999px;
+  flex: 0 0 12px;
+  height: 12px;
+  margin-top: 5px;
+}
+
+.content-band,
+.rules-grid,
+.community-section,
+.share-panel {
+  padding: 72px 0;
+}
+
+.section-heading {
+  max-width: 720px;
+}
+
+.route-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.route-list a,
+.copy-block,
+.submission-template {
+  background: var(--foreground);
+  border-radius: 8px;
+  color: white;
+  font-family: var(--font-geist-mono), Consolas, monospace;
+  line-height: 1.55;
+  overflow-x: auto;
+  padding: 18px;
+  text-decoration: none;
+}
+
+.note {
+  color: var(--muted);
+  line-height: 1.6;
+  margin-top: 18px;
+  max-width: 860px;
+}
+
+.rules-grid {
+  border-bottom: 1px solid var(--line);
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 32px;
+  grid-template-columns: 0.9fr 1.1fr;
+}
+
+ol {
+  counter-reset: rules;
+  display: grid;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  line-height: 1.45;
+  padding: 18px 18px 18px 54px;
+  position: relative;
+}
+
+li::before {
+  background: var(--accent);
+  border-radius: 999px;
+  color: white;
+  content: counter(rules);
+  counter-increment: rules;
+  font-size: 0.8rem;
+  font-weight: 900;
+  height: 26px;
+  left: 18px;
+  line-height: 26px;
+  position: absolute;
+  text-align: center;
+  top: 17px;
+  width: 26px;
+}
+
+.two-col {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: 0.75fr 1.25fr;
+}
+
+.two-col p,
+.share-panel p,
+.community-section p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.community-section {
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 26px;
+  grid-template-columns: 0.8fr 1.2fr;
+}
+
+.community-list {
+  display: grid;
+  gap: 12px;
+}
+
+.community-list p {
+  background: var(--panel);
+  border-left: 6px solid var(--gold);
+  border-radius: 8px;
+  margin: 0;
+  padding: 18px;
+}
+
+.share-panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin-bottom: 48px;
+  padding-left: 28px;
+  padding-right: 28px;
+}
+
+.copy-block {
+  margin: 28px 0 0;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 820px) {
+  .hero {
+    min-height: auto;
+    padding-top: 42px;
+  }
+
+  .hero-grid,
+  .rules-grid,
+  .two-col,
+  .community-section {
+    grid-template-columns: 1fr;
+  }
+
+  .signal-visual {
+    min-height: 360px;
+  }
+
+  .wave {
+    height: 160px;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-grid,
+  .content-band,
+  .rules-grid,
+  .community-section,
+  .share-panel {
+    width: min(100% - 28px, 1120px);
+  }
+
+  h1 {
+    font-size: 3.3rem;
+  }
+
+  .button {
+    width: 100%;
+  }
+}

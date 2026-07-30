@@ -1,0 +1,65 @@
+name: Reportar feed SASMEX
+description: Entrega una fuente RSS, Atom, CAP XML o equivalente para validar la bounty.
+title: "[feed]: "
+labels: ["feed-candidate"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por participar. No publiques CLABE, banco, telefono ni datos personales.
+        El pago por transferencia mexicana/SPEI se coordina en privado si la fuente es aceptada.
+  - type: input
+    id: url
+    attributes:
+      label: URL directa del feed
+      description: Debe ser una URL publica, directa y verificable.
+      placeholder: https://example.com/feed.xml
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de fuente
+      options:
+        - RSS
+        - Atom
+        - CAP XML
+        - JSON feed
+        - Otro endpoint equivalente
+    validations:
+      required: true
+  - type: textarea
+    id: relacion
+    attributes:
+      label: Relacion con SASMEX, CIRES o alerta sismica mexicana
+      description: Explica por que esta fuente sirve para el proyecto.
+    validations:
+      required: true
+  - type: input
+    id: status
+    attributes:
+      label: HTTP status
+      placeholder: "200"
+    validations:
+      required: true
+  - type: input
+    id: content_type
+    attributes:
+      label: Content-Type
+      placeholder: application/atom+xml, application/rss+xml, application/xml, application/json
+    validations:
+      required: true
+  - type: textarea
+    id: ultima_entrada
+    attributes:
+      label: Ultima entrada visible
+      description: Pega id, titulo, fecha/hora o un extracto breve verificable.
+    validations:
+      required: true
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas tecnicas
+      description: Incluye comandos curl, headers relevantes, frecuencia estimada o advertencias.
+    validations:
+      required: false
