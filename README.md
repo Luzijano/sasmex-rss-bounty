@@ -1,5 +1,7 @@
 # $5 USD Reward: Mexican RSS Feed for SASMEX
 
+**Open bounty issue:** https://github.com/Vicentegg4212/sasmex-rss-bounty/issues/1
+
 Public **$5 USD** reward for finding a Mexican RSS, Atom, CAP XML feed, or equivalent endpoint related to SASMEX, CIRES, or Mexican seismic alerts.
 
 Base site: https://rss.sasmex.net/
