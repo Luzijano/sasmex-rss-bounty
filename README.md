@@ -56,6 +56,21 @@ Latest entry date/time:
 Technical notes:
 ```
 
+## Submitted source for issue #1
+
+```text
+Name or alias: Luzijano
+Private contact: coordinate privately after acceptance; no payment details posted publicly
+Direct feed URL: http://www.ssn.unam.mx/rss/ultimos-sismos.xml
+Source type: RSS 2.0
+Relation to SASMEX, CIRES, or Mexican seismic alerts: Servicio Sismológico Nacional (UNAM) public feed for the latest earthquakes in Mexico; useful as an independent Mexican seismic event source for cross-checking SASMEX-related alert data.
+HTTP status: 200
+Content-Type: application/xml
+Latest visible entry: 4.1, 108 km al SUROESTE de  CD HIDALGO, CHIS
+Latest entry date/time: 2026-07-29 20:41:20 (Hora de México)
+Technical notes: RSS channel title is "Últimos sismos registrados por el SSN" and description is "Reporte de los últimos sismos en México". The first item includes geo:lat 14.043 and geo:long -92.916.
+```
+
 ## Short Sharing Copy
 
 Looking for a public Mexican RSS/Atom/CAP feed related to SASMEX, CIRES, or Mexican seismic alerts to improve https://rss.sasmex.net/.
