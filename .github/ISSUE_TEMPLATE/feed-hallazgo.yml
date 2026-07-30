@@ -1,38 +1,39 @@
-name: Reportar feed SASMEX
-description: Entrega una fuente RSS, Atom, CAP XML o equivalente para validar la bounty.
+name: Submit SASMEX feed
+description: Submit an RSS, Atom, CAP XML, or equivalent source for the bounty.
 title: "[feed]: "
 labels: ["feed-candidate"]
 body:
   - type: markdown
     attributes:
       value: |
-        Gracias por participar. La recompensa es de $5 USD por fuente aceptada.
-        No publiques CLABE, banco, telefono ni datos personales. El pago por transferencia mexicana/SPEI se coordina en privado si la fuente es aceptada.
+        Thanks for participating. The reward is $5 USD for one accepted source.
+        Do not post bank details, CLABE, phone numbers, PayPal email, or payment data publicly.
+        Payment by Mexican bank transfer/SPEI or PayPal is coordinated privately if the source is accepted.
   - type: input
     id: url
     attributes:
-      label: URL directa del feed
-      description: Debe ser una URL publica, directa y verificable.
+      label: Direct feed URL
+      description: Must be a public, direct, verifiable URL.
       placeholder: https://example.com/feed.xml
     validations:
       required: true
   - type: dropdown
     id: tipo
     attributes:
-      label: Tipo de fuente
+      label: Source type
       options:
         - RSS
         - Atom
         - CAP XML
         - JSON feed
-        - Otro endpoint equivalente
+        - Other equivalent endpoint
     validations:
       required: true
   - type: textarea
     id: relacion
     attributes:
-      label: Relacion con SASMEX, CIRES o alerta sismica mexicana
-      description: Explica por que esta fuente sirve para el proyecto.
+      label: Relation to SASMEX, CIRES, or Mexican seismic alerts
+      description: Explain why this source helps the project.
     validations:
       required: true
   - type: input
@@ -52,14 +53,14 @@ body:
   - type: textarea
     id: ultima_entrada
     attributes:
-      label: Ultima entrada visible
-      description: Pega id, titulo, fecha/hora o un extracto breve verificable.
+      label: Latest visible entry
+      description: Paste an id, title, date/time, or short verifiable excerpt.
     validations:
       required: true
   - type: textarea
     id: notas
     attributes:
-      label: Notas tecnicas
-      description: Incluye comandos curl, headers relevantes, frecuencia estimada o advertencias.
+      label: Technical notes
+      description: Include curl commands, relevant headers, estimated update frequency, or warnings.
     validations:
       required: false

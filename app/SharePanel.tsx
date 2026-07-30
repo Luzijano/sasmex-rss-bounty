@@ -1,7 +1,7 @@
 "use client";
 
 const shareText =
-  "$5 USD Reward: encuentra un RSS mexicano publico sobre SASMEX, CIRES o alertas sismicas mexicanas. Pago por fuente valida via SPEI.";
+  "$5 USD Reward: find one public Mexican RSS/Atom/CAP feed related to SASMEX, CIRES, or Mexican seismic alerts. Payment via SPEI or PayPal.";
 
 export function SharePanel() {
   const encodedText = encodeURIComponent(shareText);
@@ -11,11 +11,11 @@ export function SharePanel() {
   return (
     <section className="share-panel" aria-labelledby="share-title">
       <div>
-        <p className="eyebrow">Difusion rapida</p>
-        <h2 id="share-title">Hazlo circular</h2>
+        <p className="eyebrow">Fast sharing</p>
+        <h2 id="share-title">Help it circulate</h2>
         <p>
-          Comparte el reto con gente de datos abiertos, sismologia, RSS, civic
-          tech y comunidades mexicanas de desarrollo.
+          Share the bounty with open-data, seismology, RSS, civic-tech, and
+          Mexican developer communities.
         </p>
       </div>
 
@@ -26,7 +26,7 @@ export function SharePanel() {
           rel="noreferrer"
           target="_blank"
         >
-          Publicar en X
+          Post on X
         </a>
         <a
           className="button"
@@ -34,13 +34,13 @@ export function SharePanel() {
           rel="noreferrer"
           target="_blank"
         >
-          Enviar por WhatsApp
+          Send on WhatsApp
         </a>
         <a
           className="button"
           href={`mailto:?subject=${encodeURIComponent("Reto SASMEX RSS")}&body=${encodedText}%0A%0A${encodedUrl}`}
         >
-          Enviar por correo
+          Send by email
         </a>
       </div>
 

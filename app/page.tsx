@@ -6,17 +6,17 @@ const knownRoutes = [
 ];
 
 const acceptanceRules = [
-  "URL publica sin login, token privado ni acceso no autorizado.",
-  "Contenido parseable como RSS, Atom, CAP XML, JSON feed o equivalente util.",
-  "Relacion clara con SASMEX, CIRES o alertas sismicas mexicanas.",
-  "No duplicada de una fuente ya aceptada.",
-  "Evidencia verificable: status HTTP, content-type, ultima entrada y fecha.",
+  "Public URL with no login, private token, or unauthorized access.",
+  "Parseable content as RSS, Atom, CAP XML, JSON feed, or a useful equivalent.",
+  "Clear relation to SASMEX, CIRES, or Mexican seismic alerts.",
+  "Not a duplicate of an already accepted source.",
+  "Verifiable evidence: HTTP status, content-type, latest entry, and date/time.",
 ];
 
 const channels = [
-  "Comunidades mexicanas de software libre y datos abiertos.",
-  "Grupos de sismologia, proteccion civil y civic tech.",
-  "Personas que usan RSS, Atom, CAP XML, FDSN o alertas publicas.",
+  "Mexican open-source and open-data communities.",
+  "Seismology, civil-protection, and civic-tech groups.",
+  "People who work with RSS, Atom, CAP XML, FDSN, or public alerts.",
 ];
 
 export default function Home() {
@@ -26,18 +26,18 @@ export default function Home() {
         <div className="hero-grid">
           <div className="hero-copy">
             <p className="eyebrow">$5 USD Reward - SASMEX RSS</p>
-            <h1>Encuentra un RSS mexicano. Cobra por SPEI.</h1>
+            <h1>Find one Mexican RSS feed. Get paid.</h1>
             <p className="lead">
-              Recompensa de $5 USD para quien encuentre una fuente RSS, Atom,
-              CAP XML o endpoint equivalente para ampliar y contrastar la API
-              publica de SASMEX RSS.
+              $5 USD reward for finding a Mexican RSS, Atom, CAP XML feed, or
+              equivalent endpoint that can improve and cross-check the public
+              SASMEX RSS API.
             </p>
             <div className="hero-actions">
               <a className="button primary" href="#entrega">
-                Enviar hallazgo
+                Submit a source
               </a>
               <a className="button" href="https://rss.sasmex.net/">
-                Ver API actual
+                View current API
               </a>
             </div>
           </div>
@@ -52,15 +52,15 @@ export default function Home() {
             <div className="feed-card">
               <span className="feed-dot" />
               <div>
-                <strong>$5 USD por fuente valida</strong>
-                <p>Transferencia mexicana / SPEI</p>
+                <strong>$5 USD for one valid source</strong>
+                <p>Mexican bank transfer / SPEI or PayPal</p>
               </div>
             </div>
             <div className="feed-card alt">
               <span className="feed-dot" />
               <div>
-                <strong>Primero verificable gana</strong>
-                <p>URL directa + evidencia tecnica</p>
+                <strong>First verifiable source wins</strong>
+                <p>Direct URL + technical evidence</p>
               </div>
             </div>
           </div>
@@ -69,8 +69,8 @@ export default function Home() {
 
       <section className="content-band">
         <div className="section-heading">
-          <p className="eyebrow">Rutas conocidas</p>
-          <h2>No mandes duplicados</h2>
+          <p className="eyebrow">Known routes</p>
+          <h2>Do not submit duplicates</h2>
         </div>
         <div className="route-list">
           {knownRoutes.map((route) => (
@@ -80,15 +80,16 @@ export default function Home() {
           ))}
         </div>
         <p className="note">
-          El feed CAP actual anuncia como self a https://rss.sasmex.net/sasmex.xml,
-          pero esa ruta responde 404. Eso es bug potencial, no fuente nueva.
+          The current CAP feed advertises https://rss.sasmex.net/sasmex.xml as
+          its self URL, but that route returns 404. That is a potential bug, not
+          a new source.
         </p>
       </section>
 
       <section className="rules-grid">
         <div>
-          <p className="eyebrow">Que cuenta</p>
-          <h2>Fuentes utiles, publicas y verificables</h2>
+          <p className="eyebrow">What counts</p>
+          <h2>Useful, public, verifiable sources</h2>
         </div>
         <ol>
           {acceptanceRules.map((rule) => (
@@ -99,30 +100,30 @@ export default function Home() {
 
       <section className="content-band two-col" id="entrega">
         <div>
-          <p className="eyebrow">Entrega</p>
-          <h2>Formato minimo</h2>
+          <p className="eyebrow">Submission</p>
+          <h2>Minimum format</h2>
           <p>
-            Pega esto junto con tu hallazgo. No publiques CLABE, banco, telefono
-            ni datos personales; el pago se coordina en privado despues de
-            aceptar la fuente.
+            Paste this with your finding. Do not post bank details, CLABE, phone
+            numbers, PayPal email, or personal payment data publicly; payment is
+            coordinated privately after the source is accepted.
           </p>
         </div>
-        <pre className="submission-template">{`Nombre o alias:
-Contacto privado:
-URL directa del feed:
-Tipo de fuente:
-Relacion con SASMEX/CIRES/alerta sismica mexicana:
+        <pre className="submission-template">{`Name or alias:
+Private contact:
+Direct feed URL:
+Source type:
+Relation to SASMEX/CIRES/Mexican seismic alerts:
 HTTP status:
 Content-Type:
-Ultima entrada visible:
-Fecha/hora de la ultima entrada:
-Notas tecnicas:`}</pre>
+Latest visible entry:
+Latest entry date/time:
+Technical notes:`}</pre>
       </section>
 
       <section className="community-section">
         <div>
-          <p className="eyebrow">Donde moverlo</p>
-          <h2>La gente correcta lo puede resolver rapido</h2>
+          <p className="eyebrow">Where to share</p>
+          <h2>The right people can solve this fast</h2>
         </div>
         <div className="community-list">
           {channels.map((channel) => (

@@ -1,64 +1,63 @@
-# $5 USD Reward: RSS mexicano para SASMEX
+# $5 USD Reward: Mexican RSS Feed for SASMEX
 
-Recompensa publica de **$5 USD** para quien encuentre un feed mexicano RSS, Atom, CAP XML o endpoint equivalente relacionado con SASMEX, CIRES o alertas sismicas mexicanas.
+Public **$5 USD** reward for finding a Mexican RSS, Atom, CAP XML feed, or equivalent endpoint related to SASMEX, CIRES, or Mexican seismic alerts.
 
-Sitio base: https://rss.sasmex.net/
+Base site: https://rss.sasmex.net/
 
-## Recompensa
+## Reward
 
-- Monto: **$5 USD** por fuente nueva, valida y verificable.
-- Pago por transferencia bancaria mexicana / SPEI.
-- Solo personas con cuenta bancaria en Mexico.
-- No publiques CLABE, banco, telefono ni datos personales. El pago se coordina en privado despues de aceptar la fuente.
+- Amount: **$5 USD** for one new, valid, verifiable source.
+- Payment: Mexican bank transfer / SPEI or PayPal.
+- Do not post bank details, CLABE, phone numbers, PayPal email, or personal payment data publicly. Payment is coordinated privately after the source is accepted.
 
-## Rutas conocidas
+## Known Routes
 
-Estas rutas ya existen y no cuentan como hallazgo nuevo:
+These routes already exist and do not count as new findings:
 
 - https://rss.sasmex.net/api/v1/alerts/latest/
 - https://rss.sasmex.net/api/v1/alerts/latest/cap/
 
-Nota: el feed CAP anuncia `https://rss.sasmex.net/sasmex.xml` como self, pero esa ruta responde 404 actualmente. Eso puede reportarse como bug, pero no cuenta como fuente nueva.
+Note: the current CAP feed advertises `https://rss.sasmex.net/sasmex.xml` as its self URL, but that route currently returns 404. That can be reported as a bug, but it does not count as a new source.
 
-## Que cuenta
+## What Counts
 
-Una fuente valida debe cumplir:
+A valid source must meet these requirements:
 
-- URL publica accesible sin login, token privado ni acceso no autorizado.
-- Contenido parseable como RSS, Atom, CAP XML, JSON feed o formato equivalente util.
-- Relacion clara con SASMEX, CIRES, alerta sismica mexicana o difusion publica de eventos sismicos mexicanos.
-- No duplicada de una fuente ya aceptada.
-- Evidencia verificable: status HTTP, content-type, ultima entrada visible y fecha.
+- Public URL accessible without login, private tokens, or unauthorized access.
+- Parseable content such as RSS, Atom, CAP XML, JSON feed, or another useful equivalent format.
+- Clear relation to SASMEX, CIRES, Mexican seismic alerts, or public Mexican seismic event distribution.
+- Not a duplicate of an already accepted source.
+- Verifiable evidence: HTTP status, content-type, latest visible entry, and date/time.
 
-## No cuenta
+## What Does Not Count
 
-- Paginas HTML normales sin feed detectable.
-- Capturas sin URL directa.
-- Redes sociales sin feed publico verificable.
-- Mirrors o parametros que devuelven el mismo contenido que otra fuente aceptada.
-- Endpoints privados, filtrados, rate-limited de forma abusiva o conseguidos sin autorizacion.
+- Regular HTML pages without a detectable feed.
+- Screenshots without a direct URL.
+- Social media pages without a public, verifiable feed.
+- Mirrors or URL parameters that return the same content as an already accepted source.
+- Private, leaked, aggressively rate-limited, or unauthorized endpoints.
 
-## Como entregar
+## How To Submit
 
-Abre un issue con este formato:
+Open an issue using this format:
 
 ```text
-Nombre o alias:
-Contacto privado:
-URL directa del feed:
-Tipo de fuente: RSS / Atom / CAP XML / JSON feed / otro
-Relacion con SASMEX, CIRES o alerta sismica mexicana:
+Name or alias:
+Private contact:
+Direct feed URL:
+Source type: RSS / Atom / CAP XML / JSON feed / other
+Relation to SASMEX, CIRES, or Mexican seismic alerts:
 HTTP status:
 Content-Type:
-Ultima entrada visible:
-Fecha/hora de la ultima entrada:
-Notas tecnicas:
+Latest visible entry:
+Latest entry date/time:
+Technical notes:
 ```
 
-## Texto corto para compartir
+## Short Sharing Copy
 
-Busco un feed mexicano publico RSS/Atom/CAP relacionado con SASMEX, CIRES o alertas sismicas mexicanas para ampliar https://rss.sasmex.net/.
+Looking for a public Mexican RSS/Atom/CAP feed related to SASMEX, CIRES, or Mexican seismic alerts to improve https://rss.sasmex.net/.
 
-Pago **$5 USD** por fuente nueva, valida y verificable. Pago solo por transferencia mexicana/SPEI. No publiques datos bancarios; el pago se coordina en privado.
+I pay **$5 USD** for one new, valid, verifiable source. Payment by Mexican bank transfer/SPEI or PayPal. Do not post payment details publicly; payment is coordinated privately.
 
-Entrega requerida: URL directa, tipo de feed, evidencia HTTP, ultima entrada visible y explicacion breve de por que sirve para SASMEX/alerta sismica mexicana.
+Required submission: direct URL, feed type, HTTP evidence, latest visible entry, and a short explanation of why it helps SASMEX/Mexican seismic alerts.

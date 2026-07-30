@@ -20,13 +20,13 @@ export async function generateMetadata(): Promise<Metadata> {
   const protocol = headerList.get("x-forwarded-proto") ?? "https";
   const origin = host ? `${protocol}://${host}` : "https://rss.sasmex.net";
   const description =
-    "$5 USD por encontrar un RSS mexicano. Pago por transferencia mexicana/SPEI.";
+    "$5 USD for finding one Mexican RSS feed. Payment via SPEI or PayPal.";
   const image = `${origin}/og.png`;
 
   return {
     title: "$5 USD Reward: SASMEX RSS",
     description:
-      "Bounty para encontrar un RSS mexicano publico sobre SASMEX, CIRES y alertas sismicas mexicanas.",
+      "Bounty for finding one public Mexican RSS, Atom, or CAP feed related to SASMEX, CIRES, or Mexican seismic alerts.",
     icons: {
       icon: "/favicon.svg",
       shortcut: "/favicon.svg",
@@ -40,7 +40,7 @@ export async function generateMetadata(): Promise<Metadata> {
           url: image,
           width: 1200,
           height: 630,
-          alt: "$5 USD Reward: encuentra un RSS mexicano y cobra por SPEI.",
+          alt: "$5 USD Reward: find one Mexican RSS feed. Payment via SPEI or PayPal.",
         },
       ],
       type: "website",
