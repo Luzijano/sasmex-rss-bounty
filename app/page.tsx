@@ -25,11 +25,12 @@ export default function Home() {
       <section className="hero">
         <div className="hero-grid">
           <div className="hero-copy">
-            <p className="eyebrow">Bounty mexicana - SASMEX RSS</p>
-            <h1>Encuentra feeds sismicos publicos. Cobra por SPEI.</h1>
+            <p className="eyebrow">$5 USD Reward - SASMEX RSS</p>
+            <h1>Encuentra un RSS mexicano. Cobra por SPEI.</h1>
             <p className="lead">
-              Busco fuentes RSS, Atom, CAP XML o endpoints equivalentes para
-              ampliar y contrastar la API publica de SASMEX RSS.
+              Recompensa de $5 USD para quien encuentre una fuente RSS, Atom,
+              CAP XML o endpoint equivalente para ampliar y contrastar la API
+              publica de SASMEX RSS.
             </p>
             <div className="hero-actions">
               <a className="button primary" href="#entrega">
@@ -51,7 +52,7 @@ export default function Home() {
             <div className="feed-card">
               <span className="feed-dot" />
               <div>
-                <strong>Premio por fuente valida</strong>
+                <strong>$5 USD por fuente valida</strong>
                 <p>Transferencia mexicana / SPEI</p>
               </div>
             </div>

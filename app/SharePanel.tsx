@@ -1,7 +1,7 @@
 "use client";
 
 const shareText =
-  "Reto SASMEX RSS: encuentra feeds publicos RSS/Atom/CAP sobre SASMEX, CIRES o alertas sismicas mexicanas. Pago por fuente valida via SPEI.";
+  "$5 USD Reward: encuentra un RSS mexicano publico sobre SASMEX, CIRES o alertas sismicas mexicanas. Pago por fuente valida via SPEI.";
 
 export function SharePanel() {
   const encodedText = encodeURIComponent(shareText);

@@ -20,34 +20,34 @@ export async function generateMetadata(): Promise<Metadata> {
   const protocol = headerList.get("x-forwarded-proto") ?? "https";
   const origin = host ? `${protocol}://${host}` : "https://rss.sasmex.net";
   const description =
-    "Encuentra feeds sismicos publicos. Cobra por transferencia mexicana/SPEI.";
+    "$5 USD por encontrar un RSS mexicano. Pago por transferencia mexicana/SPEI.";
   const image = `${origin}/og.png`;
 
   return {
-    title: "Reto SASMEX RSS",
+    title: "$5 USD Reward: SASMEX RSS",
     description:
-      "Bounty para encontrar feeds publicos RSS, Atom o CAP sobre SASMEX, CIRES y alertas sismicas mexicanas.",
+      "Bounty para encontrar un RSS mexicano publico sobre SASMEX, CIRES y alertas sismicas mexicanas.",
     icons: {
       icon: "/favicon.svg",
       shortcut: "/favicon.svg",
     },
     metadataBase: new URL(origin),
     openGraph: {
-      title: "Reto SASMEX RSS",
+      title: "$5 USD Reward: SASMEX RSS",
       description,
       images: [
         {
           url: image,
           width: 1200,
           height: 630,
-          alt: "Reto SASMEX RSS: encuentra feeds publicos y cobra por SPEI.",
+          alt: "$5 USD Reward: encuentra un RSS mexicano y cobra por SPEI.",
         },
       ],
       type: "website",
     },
     twitter: {
       card: "summary_large_image",
-      title: "Reto SASMEX RSS",
+      title: "$5 USD Reward: SASMEX RSS",
       description,
       images: [image],
     },

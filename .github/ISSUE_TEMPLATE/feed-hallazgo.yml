@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Gracias por participar. No publiques CLABE, banco, telefono ni datos personales.
-        El pago por transferencia mexicana/SPEI se coordina en privado si la fuente es aceptada.
+        Gracias por participar. La recompensa es de $5 USD por fuente aceptada.
+        No publiques CLABE, banco, telefono ni datos personales. El pago por transferencia mexicana/SPEI se coordina en privado si la fuente es aceptada.
   - type: input
     id: url
     attributes:

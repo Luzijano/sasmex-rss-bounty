@@ -1,12 +1,12 @@
-# Reto SASMEX RSS
+# $5 USD Reward: RSS mexicano para SASMEX
 
-Bounty publica para encontrar mas fuentes RSS, Atom, CAP XML o endpoints equivalentes relacionados con SASMEX, CIRES o alertas sismicas mexicanas.
+Recompensa publica de **$5 USD** para quien encuentre un feed mexicano RSS, Atom, CAP XML o endpoint equivalente relacionado con SASMEX, CIRES o alertas sismicas mexicanas.
 
 Sitio base: https://rss.sasmex.net/
 
 ## Recompensa
 
-- Pago por fuente nueva, valida y verificable.
+- Monto: **$5 USD** por fuente nueva, valida y verificable.
 - Pago por transferencia bancaria mexicana / SPEI.
 - Solo personas con cuenta bancaria en Mexico.
 - No publiques CLABE, banco, telefono ni datos personales. El pago se coordina en privado despues de aceptar la fuente.
@@ -57,8 +57,8 @@ Notas tecnicas:
 
 ## Texto corto para compartir
 
-Busco feeds publicos RSS/Atom/CAP relacionados con SASMEX, CIRES o alertas sismicas mexicanas para ampliar https://rss.sasmex.net/.
+Busco un feed mexicano publico RSS/Atom/CAP relacionado con SASMEX, CIRES o alertas sismicas mexicanas para ampliar https://rss.sasmex.net/.
 
-Pago recompensa por fuente nueva, valida y verificable. Pago solo por transferencia mexicana/SPEI. No publiques datos bancarios; el pago se coordina en privado.
+Pago **$5 USD** por fuente nueva, valida y verificable. Pago solo por transferencia mexicana/SPEI. No publiques datos bancarios; el pago se coordina en privado.
 
 Entrega requerida: URL directa, tipo de feed, evidencia HTTP, ultima entrada visible y explicacion breve de por que sirve para SASMEX/alerta sismica mexicana.
